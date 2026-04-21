@@ -1,0 +1,1 @@
+ALTER TABLE public.milk_scans ADD COLUMN scanned_by TEXT;

@@ -1,0 +1,1 @@
+ALTER TABLE public.notes ADD COLUMN month_key TEXT NOT NULL DEFAULT to_char(now(), 'YYYY-MM');
